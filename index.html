@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>AsyncAPI</title>
+		<link rel="stylesheet" href="src/output.css" />
+	</head>
+	<body>
+		<div class="w-130 my-2 mx-auto border border-neutral-400 rounded-md">
+			<div class="flex items-center border-b border-neutral-400 px-5 py-5 gap-3">
+				<img id="image"
+					class="w-25 border-none rounded-[50%]"
+					src="https://randomuser.me/api/portraits/women/73.jpg"
+					alt=""
+				/>
+				<div class="">
+					<h1 id="name" class="font-bold text-xl">Name</h1>
+					<p class="description">Lorem, ipsum dolor.</p>
+				</div>
+			</div>
+			<div class="items-center border-b px-5 py-2">
+				<h1 class="font-medium text-sm text-neutral-500">PERSONAL DETAILS</h1>
+				<div class="font-medium text-[13px] py-4 flex flex-col gap-1 text-neutral-500">
+					<div class="flex justify-between">
+						<p >Date of birth</p>
+						<p id="dob">07 May 1964 (age 62)</p>
+					</div>
+					<div class="flex justify-between">
+						<p>Gender</p>
+						<p id="gender">Male</p>
+					</div>
+					<div class="flex justify-between">
+						<p>Nationality</p>
+						<p id="nationality">Indian</p>
+					</div>
+					<div class="flex justify-between">
+						<p>INSEE no.</p>
+						<p id="inseeNo">1 64 04 87 219 940 17</p>
+					</div>
+				</div>
+			</div>
+			<div class="items-center border-b px-5 py-2">
+				<h1 class="font-medium text-sm text-neutral-500">ADDRESS</h1>
+				<div class="font-medium text-[13px] py-4 flex flex-col gap-1 text-neutral-500">
+						<p id="address1">4033 Avenue de la Republique</p>
+						<p id="address2">Reims, Alpes-de-Haute-Provence</p>
+                        <p id="address3">15878, France </p>
+					</div>
+				</div>
+                <div class="items-center border-b px-5 py-2">
+				<h1 class="font-medium text-sm text-neutral-500">CONTACT</h1>
+				<div class="font-medium text-[13px] py-4 flex flex-col gap-1 text-neutral-500">
+					<div class="flex justify-between">
+						<p>Email</p>
+						<p id="email" class="text-blue-500">ilan.simon@example.com</p>
+					</div>
+					<div class="flex justify-between">
+						<p>Landline</p>
+						<p id="cell">05-43-05-48-40</p>
+					</div>
+					<div class="flex justify-between">
+						<p>Mobile</p>
+						<p id="mobile">06-90-05-00-11</p>
+					</div>
+				</div>
+			</div>
+              <div class="items-center px-5 py-2">
+				<h1 class="font-medium text-sm text-neutral-500">ACCOUNT</h1>
+				<div class="font-medium text-[13px] py-4 flex flex-col gap-1 text-neutral-500">
+					<div class="flex justify-between">
+						<p>Username</p>
+						<p id="username" class="text-blue-500">lazykoala180</p>
+					</div>
+					<div class="flex justify-between">
+						<p>Registered</p>
+						<p id="regAt">05 Oct 2019 (6 yrs)</p>
+					</div>
+					<div class="flex justify-between">
+						<p>UUID</p>
+						<p id="uuid">5fc60b01-27f3-4862</p>
+					</div>
+				</div>
+			</div>
+			</div>
+		</div>
+        <div class="mx-auto mt-2">
+            <button onclick="fetchNewUser()" class="bg-violet-600 px-5 py-2 border border-violet-400 rounded-2xl absolute top-3 right-3 text-white">Refresh</button>
+        </div>
+		<script src="app.js"></script>
+	</body>
+</html>
